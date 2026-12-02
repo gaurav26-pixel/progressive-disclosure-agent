@@ -1,0 +1,202 @@
+[
+  {
+    "id": "Q1",
+    "category": "Sales",
+    "query": "What is our policy on offering a 15% discount to a client?",
+    "progressive": {
+      "tokens": 1983,
+      "latency_s": 3.13,
+      "accuracy": 5,
+      "judge_note": "All key facts present without any omissions.",
+      "answer": "According to our Pricing & Discount Approval Policy:\n\n* **Approval Required:** A 15% discount falls within the 11% to 20% tier, which **requires Sales Manager approval in Salesforce** before it can be offered to a client.\n* **Plan Restriction:** Discounts apply strictly to **annual or multi-year contracts** (discounts are never permitted on monthly billing plans)."
+    },
+    "baseline": {
+      "tokens": 3352,
+      "latency_s": 1.17,
+      "accuracy": 3,
+      "judge_note": "Missing the contract duration restriction condition.",
+      "answer": "Discounts between 11% and 20% require Sales Manager approval in Salesforce."
+    },
+    "token_savings_pct": 40.8
+  },
+  {
+    "id": "Q2",
+    "category": "HR Handbook",
+    "query": "How many weeks of paid parental leave do secondary caregivers get, and what is the ramp-back schedule?",
+    "progressive": {
+      "tokens": 1924,
+      "latency_s": 3.62,
+      "accuracy": 5,
+      "judge_note": "All key facts present without any omissions or hallucinations.",
+      "answer": "Based on the company's employee handbook:\n\n* **Paid Parental Leave:** Secondary caregivers receive **6 weeks** of fully paid parental leave, which can be used within 12 months of the child's birth or adoption.\n* **Ramp-Back Schedule:** Returning parents may opt for a **4-week gradual ramp-back schedule** working 4 days per week at 100% pay."
+    },
+    "baseline": {
+      "tokens": 3357,
+      "latency_s": 1.29,
+      "accuracy": 4,
+      "judge_note": "Missing the 12-month timeframe condition for secondary leave.",
+      "answer": "Secondary caregivers receive 6 weeks of fully paid parental leave. \n\nReturning parents may opt for a 4-week gradual ramp-back schedule. This schedule allows working 4 days a week at 100% pay."
+    },
+    "token_savings_pct": 42.7
+  },
+  {
+    "id": "Q3",
+    "category": "HR Handbook",
+    "query": "What is the annual Learning & Development budget and when is manager sign-off required?",
+    "progressive": {
+      "tokens": 2365,
+      "latency_s": 2.63,
+      "accuracy": 4,
+      "judge_note": "Most key facts present with minor omission of carryover.",
+      "answer": "According to the company's Employee Handbook:\n\n* **Annual L&D Budget:** Every full-time employee receives an annual **\u20b975,000** Learning & Development budget for books, courses, certifications, and conferences.\n* **Manager Sign-off:** Expenses **under \u20b915,000 are auto-approved**, but any single expense **above \u20b915,000 requires manager sign-off** in Workday."
+    },
+    "baseline": {
+      "tokens": 3353,
+      "latency_s": 1.18,
+      "accuracy": 4,
+      "judge_note": "Most key facts present with minor omission of carryover.",
+      "answer": "The annual L&D budget is \u20b975,000. Manager sign-off in Workday is required for any expenses above \u20b915,000."
+    },
+    "token_savings_pct": 29.5
+  },
+  {
+    "id": "Q4",
+    "category": "HR Handbook",
+    "query": "What is our ESOP vesting schedule and post-termination exercise window?",
+    "progressive": {
+      "tokens": 1542,
+      "latency_s": 3.88,
+      "accuracy": 4,
+      "judge_note": "Missed the monthly vesting details.",
+      "answer": "Based on the Employee Handbook:\n\n* **ESOP Vesting Schedule:** Standard 4-year vesting schedule with a 1-year cliff.\n* **Post-Termination Exercise Window:** Departing employees have a **90-day** post-termination exercise window to purchase vested options."
+    },
+    "baseline": {
+      "tokens": 3350,
+      "latency_s": 18.28,
+      "accuracy": 5,
+      "judge_note": "All key facts present without errors.",
+      "answer": "Our ESOP vesting schedule is 4 years with a 1-year cliff. \nAfter the 1-year cliff, remaining options vest monthly over the next 36 months. \nDeparting employees have a 90-day post-termination exercise window to purchase vested options."
+    },
+    "token_savings_pct": 54.0
+  },
+  {
+    "id": "Q5",
+    "category": "HR Handbook",
+    "query": "When do employees qualify for a paid sabbatical and what are the cash tenure bonuses?",
+    "progressive": {
+      "tokens": 1703,
+      "latency_s": 3.32,
+      "accuracy": 5,
+      "judge_note": "All key sabbatical and bonus facts present accurately.",
+      "answer": "Based on the employee handbook:\n\n* **Paid Sabbatical Qualification:** Employees are eligible for a **4-week fully paid sabbatical** after completing **4 years** of continuous full-time service. *(Note: Sabbaticals must be scheduled at least 3 months in advance with manager approval and cannot be split into smaller blocks.)*\n* **Cash Tenure Bonuses:** \n  * **2 years:** \u20b925,000\n  * **3 years:** \u20b950,000\n  * **5 years:** \u20b91,00,000"
+    },
+    "baseline": {
+      "tokens": 3352,
+      "latency_s": 1.21,
+      "accuracy": 5,
+      "judge_note": "All key facts present without any missing details.",
+      "answer": "Employees qualify for a 4-week fully paid sabbatical after completing 4 years of continuous full-time service. \n\nCash tenure bonuses are:\n- \u20b925,000 at 2 years\n- \u20b950,000 at 3 years\n- \u20b91,00,000 at 5 years"
+    },
+    "token_savings_pct": 49.2
+  },
+  {
+    "id": "Q6",
+    "category": "HR Remote",
+    "query": "What are our core collaboration hours and home office setup stipend?",
+    "progressive": {
+      "tokens": 1510,
+      "latency_s": 3.42,
+      "accuracy": 5,
+      "judge_note": "All key facts present without any factual errors.",
+      "answer": "Based on the remote work policy:\n\n* **Core collaboration hours:** 10:30 AM to 4:00 PM IST (team members must be reachable on Slack during these hours).\n* **Home office setup stipend:** A one-time \u20b940,000 stipend for new hires, which is reimbursed via Expensify with receipts."
+    },
+    "baseline": {
+      "tokens": 3348,
+      "latency_s": 1.4,
+      "accuracy": 4,
+      "judge_note": "Most key facts present, minor omission of Expensify.",
+      "answer": "Our core collaboration hours are 10:30 AM to 4:00 PM IST. \n\nNew hires receive a one-time \u20b940,000 home office setup stipend."
+    },
+    "token_savings_pct": 54.9
+  },
+  {
+    "id": "Q7",
+    "category": "Operations",
+    "query": "What is the daily meal allowance cap during business travel and the flight class rule?",
+    "progressive": {
+      "tokens": 2320,
+      "latency_s": 3.62,
+      "accuracy": 5,
+      "judge_note": "All key facts present with zero hallucinations.",
+      "answer": "Based on the Expense Policy:\n\n* **Daily Meal Allowance Cap:** \u20b92,500 per day during business travel (note that alcohol is not reimbursable).\n* **Flight Class Rule:** Economy class is standard for all flights under 6 hours."
+    },
+    "baseline": {
+      "tokens": 3352,
+      "latency_s": 18.11,
+      "accuracy": 5,
+      "judge_note": "All key facts accurately captured and presented.",
+      "answer": "The daily meal allowance is \u20b92,500. Economy class is standard for flights under 6 hours."
+    },
+    "token_savings_pct": 30.8
+  },
+  {
+    "id": "Q8",
+    "category": "Security",
+    "query": "Which password hashing algorithms are allowed and how often must production API keys rotate?",
+    "progressive": {
+      "tokens": 1275,
+      "latency_s": 2.65,
+      "accuracy": 5,
+      "judge_note": "All key facts present without any hallucinations.",
+      "answer": "Based on the security policy (`security/auth_policy.md`):\n\n1. **Password Hashing Algorithms:**\n   * **Allowed:** `Argon2id` or `bcrypt` (with a cost factor $\\ge 12$).\n   * **Forbidden:** `MD5` and `SHA-1` must never be used.\n\n2. **Production API Key Rotation:**\n   * All production service API keys must be rotated **every 90 days**."
+    },
+    "baseline": {
+      "tokens": 3351,
+      "latency_s": 1.22,
+      "accuracy": 5,
+      "judge_note": "All key facts present without any hallucinations.",
+      "answer": "Allowed algorithms: Argon2id or bcrypt (cost factor >= 12). Never use MD5 or SHA-1.\n\nRotation: Every 90 days."
+    },
+    "token_savings_pct": 62.0
+  },
+  {
+    "id": "Q9",
+    "category": "Security",
+    "query": "Within how many minutes must a suspected security breach be reported, and should we shut down compromised servers?",
+    "progressive": {
+      "tokens": 1629,
+      "latency_s": 3.06,
+      "accuracy": 5,
+      "judge_note": "All key facts present without any errors.",
+      "answer": "Based on the security incident response policy:\n\n1. **Reporting timeframe:** A suspected security breach must be reported to `#sec-incidents` and `security@company.com` within **15 minutes** of discovery.\n2. **Server shutdown:** **No**, you should **not** shut down compromised servers. Instead, you must **isolate them from the network** to preserve forensic evidence and prevent the deletion of logs."
+    },
+    "baseline": {
+      "tokens": 3356,
+      "latency_s": 1.22,
+      "accuracy": 4,
+      "judge_note": "Most facts present, missed specific contact channels.",
+      "answer": "A suspected security breach must be reported within 15 minutes. \n\nDo not shut down compromised servers; isolate them from the network instead to preserve forensic evidence."
+    },
+    "token_savings_pct": 51.5
+  },
+  {
+    "id": "Q10",
+    "category": "Security",
+    "query": "What encryption standards are required for PII at rest and in transit, and what is the deletion SLA?",
+    "progressive": {
+      "tokens": 2545,
+      "latency_s": 4.28,
+      "accuracy": 4,
+      "judge_note": "Added extra backup detail not in ground truth.",
+      "answer": "Based on the data privacy guidelines:\n\n* **Encryption at Rest:** AES-256\n* **Encryption in Transit:** TLS 1.3\n* **Deletion SLA:** Honor user data deletion requests (GDPR/CCPA) within **30 days** across primary databases and backups."
+    },
+    "baseline": {
+      "tokens": 3357,
+      "latency_s": 1.12,
+      "accuracy": 5,
+      "judge_note": "All key facts perfectly matched ground truth.",
+      "answer": "PII must be encrypted at rest using AES-256 and in transit using TLS 1.3. \n\nThe data deletion SLA is within 30 days."
+    },
+    "token_savings_pct": 24.2
+  }
+]
